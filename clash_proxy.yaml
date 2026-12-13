@@ -1,4 +1,4 @@
-# Last Modified: 2026-12-12 20:10:35
+# Last Modified: 2026-12-13 17:54:12
 
 # Usage: add bellow content in your clash.yaml
 #rule-providers:
@@ -4625,6 +4625,8 @@ payload:
   - DOMAIN-SUFFIX,schwab.com.cn
   - DOMAIN-SUFFIX,schwab.com.hk
   - DOMAIN-SUFFIX,schwab.co.uk
+  - DOMAIN-SUFFIX,thinkorswim.com
+  - DOMAIN-SUFFIX,tdameritrade.com
   - DOMAIN,e122475.dscg.akamaiedge.net
   - DOMAIN,licdn.cn.cdn20.com
   - DOMAIN,linkedin.sc.omtrdc.net
