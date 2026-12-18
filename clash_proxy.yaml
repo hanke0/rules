@@ -1,4 +1,4 @@
-# Last Modified: 2026-12-17 11:01:36
+# Last Modified: 2026-12-18 09:57:03
 
 # Usage: add bellow content in your clash.yaml
 #rule-providers:
@@ -2533,6 +2533,7 @@ payload:
   - DOMAIN-SUFFIX,mobatek.net
   - DOMAIN-SUFFIX,mobile01.com
   - DOMAIN-SUFFIX,mobileways.de
+  - DOMAIN-SUFFIX,mobilism.org
   - DOMAIN-SUFFIX,moby.to
   - DOMAIN-SUFFIX,mod.io
   - DOMAIN-SUFFIX,modernchinastudies.org
