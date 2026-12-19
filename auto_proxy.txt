@@ -1,5 +1,5 @@
 [AutoProxy 0.2.9]
-! Last Modified: 2026-12-18 09:57:03
+! Last Modified: 2026-12-19 09:54:26
 
 ||x.ai
 ||z-lib.gs
@@ -1081,6 +1081,7 @@
 ||eevpn.com
 ||efksoft.com
 ||efukt.com
+||ehgt.org
 ||eic-av.com
 ||eireinikotaerukai.com
 ||eksisozluk.com
@@ -2093,6 +2094,7 @@
 ||itemfix.com
 ||itiger.com
 ||itigerup.com
+||itsacg.com
 ||itshidden.com
 ||itweet.net
 ||iuhrdf.org
@@ -2661,6 +2663,7 @@
 ||nfscofficial.com
 ||nftstorage.link
 ||nga.mil
+||nhentai.com
 ||nhentai.net
 ||nic.cz.cc
 ||nic.gov
