@@ -1,5 +1,5 @@
 [AutoProxy 0.2.9]
-! Last Modified: 2026-12-26 14:27:20
+! Last Modified: 2026-12-27 00:09:22
 
 ||z-lib.gs
 ||m-team.cc
@@ -8,6 +8,9 @@
 ||cursor.com
 ||cursor.so
 ||cursor.sh
+||cursor-cdn.com
+||cursorapi.com
+||cursorvm.com
 ||x.ai
 ||grok.com
 ||000webhost.com
@@ -214,6 +217,7 @@
 ||annas-archive.gd
 ||annas-archive.gl
 ||annas-archive.pk
+||anntw.com
 ||anobii.com
 ||anonfiles.com
 ||anonymouse.org
@@ -297,6 +301,7 @@
 ||asiansexdiary.com
 ||asiaone.com
 ||asiasociety.org
+||asiatimes.com
 ||ask.com
 ||askstudent.com
 ||askynz.net
@@ -636,6 +641,7 @@
 ||cdn.softlayer.net
 ||cdn.statically.io
 ||cdninstagram.com
+||cdns.com.tw
 ||cdp1998.org
 ||cdp2006.org
 ||cdpeu.org
@@ -789,6 +795,7 @@
 ||cnbbnews.wordpress.com
 ||cnbeta.com.tw
 ||cnd.org
+||cnews.com.tw
 ||cnnews.chosun.com
 ||cnpolitics.org
 ||cnyes.com
@@ -1473,6 +1480,7 @@
 ||global.bing.com
 ||global.ssl.fastly.net
 ||globaljihad.net
+||globalnewstv.com.tw
 ||globalrescue.net
 ||globalvoices.org
 ||globalvoicesonline.org
@@ -1965,6 +1973,7 @@
 ||hyperbeam.com
 ||hyperrate.com
 ||hypothes.is
+||i-meihua.com
 ||i.111666.best
 ||i.lithium.com
 ||i2p2.de
@@ -2920,6 +2929,7 @@
 ||pinterest.ph
 ||pinterest.pt
 ||pinterest.se
+||pinview.com.tw
 ||pixeldrain.com
 ||pixelqi.com
 ||pixiv.net
@@ -3505,6 +3515,7 @@
 ||taiwanjustice.net
 ||taiwanncf.org.tw
 ||taiwannews.com.tw
+||taiwantimes.com.tw
 ||taiwantoday.tw
 ||taiwantt.org.tw
 ||talkatone.com
@@ -3519,6 +3530,7 @@
 ||tapatalk.com
 ||taptap.io
 ||tardigrade.io
+||taronews.tw
 ||tarr.uspto.gov
 ||taup.net
 ||taweet.com
