@@ -1,4 +1,4 @@
-# Last Modified: 2026-12-26 10:46:13
+# Last Modified: 2026-12-26 14:27:20
 
 # Usage: add bellow content in your clash.yaml
 #rule-providers:
@@ -22,13 +22,15 @@
 #  - RULE-SET,proxy,PROXY
 
 payload:
-  - DOMAIN-SUFFIX,x.ai
   - DOMAIN-SUFFIX,z-lib.gs
   - DOMAIN-SUFFIX,m-team.cc
   - DOMAIN-SUFFIX,m-team.io
   - DOMAIN-SUFFIX,m-team.co
   - DOMAIN-SUFFIX,cursor.com
   - DOMAIN-SUFFIX,cursor.so
+  - DOMAIN-SUFFIX,cursor.sh
+  - DOMAIN-SUFFIX,x.ai
+  - DOMAIN-SUFFIX,grok.com
   - IP-CIDR,74.125.0.0/16,no-resolve
   - IP-CIDR,74.125.23.127/32,no-resolve
   - IP-CIDR,18.194.0.0/15,no-resolve
